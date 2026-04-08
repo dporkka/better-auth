@@ -50,7 +50,7 @@
     }
   },
   "dependencies": {
-    "defu": "^6.1.4",
+    "defu": "^6.1.5",
     "zod": "^4.1.12"
   },
   "peerDependencies": {
