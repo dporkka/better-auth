@@ -58,9 +58,9 @@
   },
   "dependencies": {
     "@better-fetch/fetch": "catalog:",
-    "fast-xml-parser": "^5.2.5",
+    "fast-xml-parser": "^5.7.0",
     "jose": "^6.1.0",
-    "samlify": "^2.10.1",
+    "samlify": "^2.13.0",
     "zod": "^4.1.12"
   },
   "devDependencies": {
